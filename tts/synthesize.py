@@ -88,8 +88,16 @@ def main():
             print(e, "-> 엣지 음성으로 대체")
     if audio is None:
         voice = os.environ.get("EDGE_VOICE", "").strip() or "ko-KR-HyunsuMultilingualNeural"
-        audio = edge(voice, "briefing.txt", "briefing.mp3", rate)
-        engine = "edge"
+        try:
+            audio = edge(voice, "briefing.txt", "briefing.mp3", rate)
+            engine = "edge"
+        except Exception as e:
+            # 엣지 음성이 계속 실패하면, 어제 음성을 틀지 않도록 구글 번역 음성(gTTS)으로라도 오늘 것을 만듦
+            print("엣지 음성 실패 -> gTTS로 대체:", e)
+            from gtts import gTTS
+            gTTS(open("briefing.txt", encoding="utf-8").read(), lang="ko").save("briefing.mp3")
+            audio = open("briefing.mp3", "rb").read()
+            voice, engine = "gtts-ko", "gtts"
     samples = []
     if os.path.exists("tts/samples.txt"):
         os.makedirs("samples", exist_ok=True)

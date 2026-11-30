@@ -5,13 +5,18 @@ on:
     branches: [main]
     paths: [briefing.txt, .github/workflows/tts.yml, tts/synthesize.py]
   workflow_dispatch:
+  schedule:
+    # 오늘 음성이 없을 때만 다시 시도 (한국 시간 8:47, 9:07, 9:37)
+    - cron: "47 23 * * *"
+    - cron: "7 0 * * *"
+    - cron: "37 0 * * *"
 
 permissions:
   contents: write
 
 concurrency:
   group: tts
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   tts:
@@ -19,9 +24,17 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+      - name: 오늘 음성이 이미 있는지 확인
+        id: need
+        run: |
+          b=$(python3 -c "import json;print(json.load(open('briefing.json')).get('date',''))")
+          a=$(python3 -c "import json;print(json.load(open('audio.json')).get('date',''))" 2>/dev/null || echo none)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$a" = "$b" ]; then echo "run=false" >> $GITHUB_OUTPUT; echo "이미 최신 음성 있음"; else echo "run=true" >> $GITHUB_OUTPUT; fi
       - name: 음성 도구 설치
-        run: pip install --quiet edge-tts
+        if: steps.need.outputs.run == 'true'
+        run: pip install --quiet edge-tts gTTS
       - name: briefing.txt를 MP3로 변환
+        if: steps.need.outputs.run == 'true'
         env:
           GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
           TTS_VOICE: ${{ vars.TTS_VOICE }}
@@ -29,6 +42,7 @@ jobs:
           EDGE_RATE: ${{ vars.EDGE_RATE }}
         run: python3 tts/synthesize.py
       - name: 결과 저장
+        if: steps.need.outputs.run == 'true'
         run: |
           git add briefing.mp3 audio.json
           [ -d samples ] && git add samples || true
