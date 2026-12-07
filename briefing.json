@@ -1,126 +1,128 @@
 {
-  "date": "2026-12-07",
-  "dateLabel": "12월 7일 (월)",
-  "headline": "주말 새 미국 장은 쉬었고, 비트코인이 양자컴퓨터 공포에 한 주 26% 넘게 빠졌어. 이번 주 목요일 FOMC·선물옵션 만기·미국 CPI가 한날에 몰려 있어.",
-  "recap": null,
-  "alert": "오늘 9시 코스피 개장이 금요일 미 기술주 급락(나스닥 -2.4%)을 얼마나 반영할지, 그리고 목요일(10일) 새벽 4시 FOMC를 앞둔 경계심이 관전 포인트야.",
+  "date": "2026-12-08",
+  "dateLabel": "12월 8일 (화)",
+  "headline": "테슬라-스페이스X 합병 무산과 엔비디아 악재에 나스닥이 1.5% 빠졌어. 이번 주 FOMC 인상은 기정사실이고, 시장은 이제 1월 추가 인상까지 보고 있어.",
+  "recap": {
+    "title": "코스피, 1.9% 갭상승 출발했지만 결국 약보합 마감",
+    "body": "7일 코스피는 5,341로 출발했다가 외국인이 약 5,900억 원을 팔면서 0.34% 내린 5,223.94에 끝났어. 원·달러는 8.3원 내린 1,314.4원으로 약 2년 2개월 만에 최저였어."
+  },
+  "alert": "목요일(10일) 새벽 4시 FOMC를 앞두고 오늘 코스피가 밤사이 반도체주 급락(필라델피아 반도체지수 -3.95%)을 얼마나 반영할지 봐야 해.",
   "market": [
     {
-      "label": "S&P 500 (4일)",
-      "value": "7,297.07",
-      "change": "-1.47%",
+      "label": "S&P 500",
+      "value": "7,222.54",
+      "change": "-1.02%",
       "dir": "down"
     },
     {
-      "label": "나스닥 (4일)",
-      "value": "24,186.80",
-      "change": "-2.37%",
+      "label": "나스닥",
+      "value": "23,826.04",
+      "change": "-1.49%",
       "dir": "down"
     },
     {
-      "label": "다우 (4일)",
-      "value": "50,760.80",
-      "change": "-0.77%",
+      "label": "다우",
+      "value": "50,420.61",
+      "change": "-0.67%",
       "dir": "down"
     },
     {
-      "label": "코스피 (4일)",
-      "value": "5,241.55",
-      "change": "-5.01%",
+      "label": "코스피 (7일)",
+      "value": "5,223.94",
+      "change": "-0.34%",
       "dir": "down"
     },
     {
-      "label": "코스닥 (4일)",
-      "value": "711.39",
-      "change": "-5.92%",
+      "label": "코스닥 (7일)",
+      "value": "707.27",
+      "change": "-0.58%",
       "dir": "down"
     },
     {
-      "label": "미 국채 10년물 (4일)",
-      "value": "5.016%",
-      "change": "-6bp",
+      "label": "미 국채 10년물",
+      "value": "5.00%",
+      "change": "소폭 하락",
       "dir": "down"
     },
     {
-      "label": "원·달러 (4일)",
-      "value": "1,322.7원",
-      "change": "+1.4원",
-      "dir": "up"
-    },
-    {
-      "label": "WTI (4일)",
-      "value": "$83.15",
-      "change": "-1.43%",
+      "label": "원·달러 (7일)",
+      "value": "1,314.4원",
+      "change": "-8.3원",
       "dir": "down"
     },
     {
-      "label": "브렌트유 (4일)",
-      "value": "$91.63",
-      "change": "-1.4%",
+      "label": "WTI",
+      "value": "$81.59",
+      "change": "-1.9%",
+      "dir": "down"
+    },
+    {
+      "label": "브렌트유",
+      "value": "$89.89",
+      "change": "-1.9%",
       "dir": "down"
     },
     {
       "label": "비트코인",
-      "value": "$43,728",
-      "change": "-26.6% (주간)",
-      "dir": "down"
+      "value": "$47,626",
+      "change": "+2.4%",
+      "dir": "up"
     }
   ],
-  "marketNote": "주말이라 새 거래가 없어서 뉴욕 3대 지수·국채 10년물·유가·코스피·코스닥·원·달러는 모두 4일(금) 마지막 거래일 기준이야. 비트코인은 6일(일) 오전(UTC) CoinGecko 기준, 변동률은 7일 기준이야.",
+  "marketNote": "뉴욕 3대 지수·국채 10년물·유가·비트코인은 7일(월) 미국 장 마감 기준이고, 코스피·코스닥·원·달러(서울 오후 3시 30분)는 7일 국내 마감 기준이야. 달러인덱스는 마감 수치를 확인하지 못해서 뺐어.",
   "news": [
     {
-      "title": "비트코인, 양자컴퓨터 공포에 한 주 26% 넘게 폭락",
-      "body": "미 국가안보국(NSA)이 양자내성암호로 서둘러 전환하라고 권고하자 비트코인은 토요일 4만 833달러로 2024년 1월 이후 최저까지 밀렸어. 일요일엔 4만 3천 달러대로 조금 회복했고, 하루 청산 규모만 40억 달러 안팎이었대.",
-      "sowhat": "위험자산 심리가 얼어붙으면 기술주·성장주에도 부담이 번질 수 있어."
+      "title": "테슬라-스페이스X 합병 협상 결렬, 테슬라 10% 급락",
+      "body": "두 회사 특별위원회가 몸값 등 조건에서 합의하지 못하고 사상 최대 규모가 될 뻔한 합병 협상을 끝냈어. 테슬라는 10% 넘게 빠졌고 지수 전체를 끌어내렸어.",
+      "sowhat": "덩치 큰 종목 하나가 미국 지수와 국내 2차전지주 심리까지 흔들 수 있어."
     },
     {
-      "title": "이번 주 FOMC, 0.25%p 인상은 기정사실",
-      "body": "CME FedWatch상 인상 확률은 사실상 100%이고 0.25%p가 95% 안팎이야. 관심은 점도표에 담길 내년 인상 횟수인데 노무라는 1월·3월 추가 인상까지 보고 있어.",
-      "sowhat": "내년에도 금리가 더 오르면 대출 이자 부담이 쉽게 줄지 않을 수 있어."
+      "title": "엔비디아, 분기 보고서 연기에 6% 가까이 하락",
+      "body": "엔비디아가 10-Q 제출을 미루면서 내부 통제에 '중대한 취약점'이 있다고 공시했어. 젠슨 황 CEO는 목요일 하원 정보위 비공개 청문회에도 출석해.",
+      "sowhat": "AI 대장주 신뢰가 흔들리면 삼성전자·SK하이닉스에도 부담이 갈 수 있어."
     },
     {
-      "title": "'뒤늦은 데이터로 긴축' 월가에서 경고 커져",
-      "body": "일자리가 6천 명 줄었는데도 인상을 이어가는 건 과거 물가 지표에 기댄 실수일 수 있다는 지적이 나왔어. 아폴로의 토르스텐 슬록은 2011년 ECB의 성급한 인상에 빗댔고, 실질금리 상승이 침체를 부를 수 있다는 경고도 있어.",
-      "sowhat": "연준이 너무 세게 조이면 경기 둔화가 빨라질 수 있다는 얘기야."
+      "title": "번스타인 '메모리 가격 고점 근접', 반도체주 줄하락",
+      "body": "번스타인이 마이크론 투자의견을 낮추면서 메모리 가격이 고점에 가깝다고 봤어. 마이크론·샌디스크가 크게 빠졌고 필라델피아 반도체지수는 3.95% 내렸어.",
+      "sowhat": "국내 증시의 핵심인 메모리 업황 기대가 꺾이는지 지켜볼 필요가 있어."
     },
     {
-      "title": "코스피, 이번 주 5,000~5,900 변동성 장세 예상",
-      "body": "코스피는 6거래일 연속 올라 5,500선을 넘었다가 금요일 5% 급락했어. NH투자증권은 이번 주 밴드를 5,000~5,900으로 잡았고 목요일엔 선물옵션 만기까지 겹쳐.",
-      "sowhat": "하루 등락이 큰 장이라 뉴스 하나에 크게 출렁일 수 있어."
+      "title": "유가, 중동 공급 회복에 사흘째 하락",
+      "body": "푸자이라 인근 선박 간 환적 수출이 전쟁 전 수준에 가까워지면서 WTI가 81달러대로 내려왔어. 유조선 피격 소식도 있었지만 시장은 크게 반응하지 않았대.",
+      "sowhat": "유가가 내려오면 국내 기름값과 물가 부담이 조금 덜어질 수 있어."
+    },
+    {
+      "title": "원·달러 1,314원, 2년여 만에 최저",
+      "body": "미국 고용 감소로 달러가 약해지고 수출업체가 달러를 내다 팔면서 원화가 강해졌어. 7일 서울 외환시장에서 8.3원 내린 1,314.4원에 마감했어.",
+      "sowhat": "해외여행·직구 비용은 줄지만 수출 기업 채산성엔 부담이 될 수 있어."
     }
   ],
   "voices": [
     {
       "who": "도널드 트럼프",
       "role": "미국 대통령",
-      "when": "TSMC 미국 공장 기공식",
-      "said": "연준의 사고방식이 근본적으로 잘못됐다며 금리 인상 기조를 비판했어.",
-      "why": "FOMC 직전 대통령과 연준의 시각 차이가 다시 드러난 셈이야."
+      "when": "주말 발언",
+      "said": "연준이 금리를 큰 폭으로 내려야 한다고 다시 요구했어.",
+      "why": "시장은 정반대로 이번 주 인상을 기정사실로 보고 있어서 백악관과 연준의 간극이 더 커졌어."
     },
     {
-      "who": "케빈 해싯",
-      "role": "백악관 국가경제위원장",
-      "when": "이번 주 발언 (SBS 보도)",
-      "said": "지금은 금리를 올려야 할 압박이 없어 보인다고 했어.",
-      "why": "백악관은 인상에 반대하지만 시장은 여전히 인상을 거의 확실하게 보고 있어."
+      "who": "크리스토퍼 월러",
+      "role": "연준 이사",
+      "when": "FOMC 앞둔 최근 발언",
+      "said": "한 번에 0.5%p를 올리는 방안까지 거론했어.",
+      "why": "인상 폭이 커질 수 있다는 경계가 FOMC 직전 위험자산을 짓누르고 있어."
     },
     {
-      "who": "마이클 세일러",
-      "role": "스트래티지 회장",
-      "when": "주말 비트코인 급락 중",
-      "said": "양자컴퓨터로 비트코인을 실제로 공격한 사례는 아직 공개된 적이 없다고 했어.",
-      "why": "비트코인을 대량 보유한 회사 수장이 공포 진화에 나섰지만 가격은 4만 달러대에 머물러 있어."
+      "who": "토르스텐 슬록",
+      "role": "아폴로 수석 이코노미스트",
+      "when": "7일 시장 코멘트",
+      "said": "지금 금리를 올리는 건 실수라고 했어.",
+      "why": "고용이 줄어드는데 긴축을 이어가면 경기 둔화가 빨라질 수 있다는 월가 우려를 대변해."
     }
   ],
   "schedule": [
     {
-      "time": "오늘 09:00",
-      "stars": 1,
-      "title": "코스피·코스닥 개장",
-      "detail": "금요일 미 기술주 급락 반영, NH투자증권 주간 밴드 5,000~5,900"
-    },
-    {
-      "time": "화(8일)",
+      "time": "오늘 낮",
       "stars": 2,
       "title": "중국 11월 수출입",
       "detail": "중국 수요와 대중 수출 흐름 점검"
@@ -130,6 +132,12 @@
       "stars": 1,
       "title": "중국 11월 CPI·PPI",
       "detail": "중국 물가 흐름 확인"
+    },
+    {
+      "time": "수(9일)",
+      "stars": 2,
+      "title": "엔비디아 분기 보고서(10-Q) 제출 시한",
+      "detail": "내부 통제 취약점 관련 후속 내용 주목"
     },
     {
       "time": "12월 10일 04:00",
@@ -144,55 +152,55 @@
       "detail": "장 막판 변동성 주의"
     },
     {
+      "time": "12월 10일",
+      "stars": 2,
+      "title": "젠슨 황 하원 정보위 비공개 청문회",
+      "detail": "반도체 수출 통제 관련 발언 여부 주목"
+    },
+    {
       "time": "12월 10일 22:30",
       "stars": 3,
       "title": "미국 11월 소비자물가(CPI)",
-      "detail": "블룸버그 예상 헤드라인 3.8%, 근원 2.9%(전년 대비)"
-    },
-    {
-      "time": "12월 11일",
-      "stars": 1,
-      "title": "한국 12월 1~10일 수출",
-      "detail": "반도체 수출 흐름 확인"
+      "detail": "FOMC 직후 나오는 물가 지표"
     }
   ],
-  "scheduleNote": "점도표가 내년 인상을 많이 담으면 금리·달러가 오르며 기술주 부담이 커질 수 있고, 적게 담으면 긴축 부담이 다소 덜어질 수 있어. CPI가 예상보다 높거나 낮을 때도 비슷한 방향의 반응이 나올 수 있어.",
+  "scheduleNote": "점도표가 내년 인상을 많이 담거나 0.5%p 인상이 나오면 금리·달러가 오르며 기술주 부담이 커질 수 있고, 예상보다 덜 매파적이면 위험자산에 숨통이 트일 수도 있어.",
   "term": {
-    "word": "실질금리 (Real Interest Rate)",
-    "body": "은행이 말하는 금리(명목금리)에서 물가 상승률을 뺀 진짜 금리야. 금리가 4%인데 물가가 3% 오르면 실질 부담은 1%인 셈이지. 이게 너무 높아지면 기업 투자가 줄고 경기가 식을 수 있어서, 요즘 연준이 너무 세게 조인다는 걱정이 나오는 거야."
+    "word": "중대한 취약점 (Material Weakness)",
+    "body": "회사가 장부를 정확하게 관리하도록 만든 내부 통제 시스템에 큰 구멍이 있다는 뜻이야. 당장 실적이 틀렸다는 말은 아니지만, 발표된 숫자를 믿어도 되냐는 의심을 부르니까 투자자들이 민감하게 반응해. 어제 엔비디아 주가가 빠진 이유 중 하나가 바로 이거야."
   },
   "sources": [
     {
-      "title": "FinanceFeeds: Bitcoin Price $43,728 Sunday, Down 26% in a Week on Quantum Fears",
-      "url": "https://financefeeds.com/bitcoin-price-43728-sunday-down-26-percent-week-quantum-fears-bull-50000-bear-40833/"
+      "title": "아이뉴스24: 뉴욕증시, AI·반도체주 급락⋯FOMC 금리 인상 경계",
+      "url": "https://m.inews24.com/v/2034874"
     },
     {
-      "title": "Fortune: Wall Street is worried the Fed is about to wreck the economy",
-      "url": "https://fortune.com/2026/12/06/fed-rate-hike-economy-recession-inflation-ai-capex-boom-fomc-meeting/"
+      "title": "Vista Partners: Daily Market Summary for Monday, December 7, 2026",
+      "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
     },
     {
-      "title": "SBS: Fed Expected to Continue Tightening, Some Projections Point to Three Hikes",
-      "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008879304"
+      "title": "Reuters via Kitco: Stocks fall before Nvidia earnings, Fed meeting",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-07/stocks-fall-nvidia-earnings-fed-meeting"
     },
     {
-      "title": "아시아경제: [마켓 ING] 반등 후 숨고르기 코스피, FOMC 주목",
-      "url": "https://view.asiae.co.kr/article/2026120615470146682"
+      "title": "SBS Biz: 테슬라·엔비디아 악재에 뉴욕증시 일제히 약세",
+      "url": "https://biz.sbs.co.kr/article/20000351338"
     },
     {
-      "title": "블록미디어: [뉴욕증시 마감] '고용 마이너스'에도 금리 인상론…증시 일제히 하락",
-      "url": "https://www.blockmedia.co.kr/archives/1174867"
+      "title": "CNBC: SpaceX and Tesla terminate merger talks after valuation clash",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
     },
     {
-      "title": "라이센스뉴스: [마감시황] 코스피 5241.55 마감",
-      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212606"
+      "title": "청년일보: 코스피, FOMC 앞두고 5,223.94 약보합…원·달러 8.3원↓",
+      "url": "https://www.youthdaily.co.kr/news/article.html?no=230913"
     },
     {
-      "title": "이투데이: [환율마감] 원·달러 2년3개월만 최저 찍고 반등",
-      "url": "https://www.etoday.co.kr/news/view/2657122"
+      "title": "SBS Biz: FOMC 앞두고 이틀째 후퇴…코스피 5200선 턱걸이",
+      "url": "https://biz.sbs.co.kr/article/20000351233"
     },
     {
-      "title": "EnergyNow: WTI Closes at $83.15, Brent at $91.63",
-      "url": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+      "title": "Rigzone (Bloomberg): Oil Falls as Supply Recovery Outweighs Attacks",
+      "url": "https://www.rigzone.com/news/wire/oil_falls_as_supply_recovery_outweighs_attacks-07-dec-2026-185258-article/"
     }
   ]
 }
