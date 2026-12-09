@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "engine": "edge",
   "voice": "ko-KR-HyunsuMultilingualNeural",
-  "bytes": 1271376,
+  "bytes": 1293984,
   "samples": [],
-  "generatedAt": "2026-12-08T23:37:23+00:00"
+  "generatedAt": "2026-12-09T23:39:18+00:00"
 }
