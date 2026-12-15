@@ -1,215 +1,214 @@
 {
-  "date": "2026-12-15",
-  "dateLabel": "12월 15일 (화)",
-  "headline": "오라클은 호실적이었지만 AI 자금 조달 불안에 뉴욕 3대 지수가 1% 넘게 빠졌어. 오늘 밤 미국 PPI와 내일 아침 미중 정상 만남이 관건이야.",
+  "date": "2026-12-16",
+  "dateLabel": "12월 16일 (수)",
+  "headline": "근원 생산자물가가 예상의 두 배로 뛰자 1월 인상 걱정에 S&P 500이 4월 이후 최저로 밀렸어. 오늘 밤 미국 소매판매와 아침 미중 정상 만찬 결과가 관건이야.",
   "recap": {
-    "title": "어제 짚은 오라클 실적, 예상 넘었어",
-    "body": "매출 220억 9천만 달러, 조정 EPS 2.04달러로 모두 예상을 웃돌았고 클라우드 매출은 80% 늘었어. 정규장 +1.48% 마감 뒤 시간외에서 4% 안팎 올랐어."
+    "title": "어제 짚은 미국 PPI, 근원 물가가 뜨거웠어",
+    "body": "11월 PPI는 전월 대비 -0.1%로 예상과 같았지만 근원 PPI가 +0.4%로 예상(+0.2%)의 두 배였어. 추가 인상 우려에 S&P 500 -1.30%, 다우 -1.62%로 마감했어."
   },
-  "alert": "오늘 밤 10시 반 미국 11월 생산자물가(PPI)가 1월 추가 인상 기대를 더 굳힐지 봐야 해.",
+  "alert": "오늘 밤 10시 반 미국 11월 소매판매(예상 0.0%)가 1월 추가 인상 기대를 더 키울지 봐야 해.",
   "market": [
     {
       "label": "S&P 500",
-      "value": "6,984.58",
-      "change": "-1.15%",
+      "value": "6,893.46",
+      "change": "-1.30%",
       "dir": "down"
     },
     {
       "label": "나스닥",
-      "value": "23,308.75",
-      "change": "-1.18%",
+      "value": "23,106.43",
+      "change": "-0.87%",
       "dir": "down"
     },
     {
       "label": "다우",
-      "value": "48,499.55",
-      "change": "-1.01%",
+      "value": "47,713.51",
+      "change": "-1.62%",
       "dir": "down"
     },
     {
-      "label": "코스피 (14일)",
-      "value": "5,131.24",
-      "change": "+1.32%",
-      "dir": "up"
+      "label": "코스피 (15일)",
+      "value": "5,010.04",
+      "change": "-2.36%",
+      "dir": "down"
     },
     {
-      "label": "코스닥 (14일)",
-      "value": "734.17",
-      "change": "+3.71%",
+      "label": "코스닥 (15일)",
+      "value": "740.52",
+      "change": "+0.86%",
       "dir": "up"
     },
     {
       "label": "미 국채 10년물",
-      "value": "4.855%",
-      "change": "-2.8bp",
+      "value": "4.839%",
+      "change": "-2.0bp",
       "dir": "down"
     },
     {
-      "label": "달러인덱스",
-      "value": "105.9",
-      "change": "+0.39%",
+      "label": "원·달러 (15일)",
+      "value": "1,344.4원",
+      "change": "+22.1원",
       "dir": "up"
-    },
-    {
-      "label": "원·달러 (14일)",
-      "value": "1,322.3원",
-      "change": "-5.4원",
-      "dir": "down"
     },
     {
       "label": "WTI",
-      "value": "$77.52",
-      "change": "+0.4%",
-      "dir": "up"
+      "value": "$76.08",
+      "change": "-1.9%",
+      "dir": "down"
     },
     {
       "label": "브렌트유",
-      "value": "$84.78",
-      "change": "+0.01%",
-      "dir": "flat"
+      "value": "$83.17",
+      "change": "-1.9%",
+      "dir": "down"
     },
     {
       "label": "비트코인",
-      "value": "$46,406",
-      "change": "-3.06%",
+      "value": "$45,357",
+      "change": "-2.14%",
       "dir": "down"
     }
   ],
-  "marketNote": "뉴욕 3대 지수·10년물·달러인덱스·유가는 14일(현지) 뉴욕 마감, 비트코인은 14일 뉴욕 오후 기준이야. 코스피·코스닥·원·달러는 14일 국내 마감이고, 국내 증시는 오늘 오전 9시에 열려. 원·달러는 오늘 아침 7시 25분 1,325.5원이었어.",
+  "marketNote": "뉴욕 3대 지수·10년물·유가는 15일(현지) 뉴욕 마감, 비트코인은 15일 뉴욕 오후 기준이야. 코스피·코스닥·원·달러는 15일 국내 마감이고 국내 증시는 오늘 오전 9시에 열려. 달러인덱스는 장중 106을 넘어 21개월 최고를 찍은 뒤 PPI 발표 후 소폭 밀렸는데 정확한 마감값은 못 찾아서 뺐어.",
   "news": [
     {
-      "title": "AI 자금 조달 불안에 뉴욕증시 장중 반락",
-      "body": "나스닥이 장 초반 1% 넘게 오르다 1.18% 하락으로 마감했어. 엔비디아가 3% 넘게 빠졌고 금융권 사이버 공격 우려에 JP모건도 3% 안팎 내렸어.",
-      "sowhat": "AI 투자 속도가 의심받으면 삼성전자·SK하이닉스 같은 국내 반도체주도 흔들릴 수 있어."
+      "title": "근원 PPI 쇼크, S&P 500 4월 이후 최저",
+      "body": "11개 업종이 모두 내렸고 다우는 786포인트 빠졌어. 나스닥과 다우는 올해 상승분을 다 반납했고 시장은 1월 인상 확률을 약 85%로 보고 있어.",
+      "sowhat": "미국 금리가 더 오래 높게 가면 대출 금리나 환율 부담이 우리한테도 이어질 수 있어."
     },
     {
-      "title": "G20 첫날, 트럼프 '관세 덕 호황' vs 시진핑 '보호주의 안 돼'",
-      "body": "트럼프 대통령은 관세를 포함한 성장 정책으로 호황을 만들었다고 했고, 시진핑 주석은 보호주의로는 산업도 일자리도 못 지킨다고 맞섰어. 두 정상은 현지 15일 따로 만나 1월 10일 끝나는 무역 휴전 연장을 논의할 예정이야.",
-      "sowhat": "휴전이 연장되느냐가 수출 많은 우리 경제의 내년 분위기를 좌우할 수 있어."
+      "title": "엔비디아, 중국용 저사양 AI 칩까지 출하 중단",
+      "body": "로이터 보도에 따르면 엔비디아가 중국 고객에게 수출 허용 제품 4종의 공급 중단을 통보했고 350억 달러 넘는 신제품 주문도 불확실해졌어. 주가는 3.6% 내려 52주 최저로 떨어졌어.",
+      "sowhat": "AI 칩 수요가 꺾일까 하는 걱정은 삼성전자·SK하이닉스에도 바로 번질 수 있어."
     },
     {
-      "title": "미국 2년·10년물 금리차, 2024년 12월 이후 최소",
-      "body": "2년물과 10년물 금리 차이가 장중 10.1bp까지 좁혀지며 수익률 곡선이 평탄해지고 있어. 연준의 추가 인상 전망에 단기물은 버티고, 30년물은 8월 말 이후 최저로 내려왔어.",
-      "sowhat": "시장이 지금 금리는 높아도 나중엔 경기가 식을 거라고 보기 시작했다는 신호일 수 있어."
+      "title": "오라클 10% 급등, 그래도 현금은 '마이너스'",
+      "body": "분기 매출 220억 9천만 달러로 38% 늘고 클라우드 인프라는 146% 성장했어. 하지만 설비투자 탓에 잉여현금흐름이 -244억 달러로 예상보다 훨씬 나빴어.",
+      "sowhat": "AI 투자가 언제 돈이 되느냐는 질문이 시장 분위기를 계속 흔들 거야."
     },
     {
-      "title": "달러 21개월 최고 근처, 엔화는 4개월 최약세",
-      "body": "달러인덱스는 7주 연속 올라 올해 7% 넘게 상승했고, 엔·달러는 161엔대 후반까지 올라 일본 당국 개입 경계가 커졌어. 이번 주엔 영란은행·ECB·일본은행이 모두 금리를 올릴 거라는 예상이 많아.",
-      "sowhat": "엔화가 크게 움직이면 원화 환율과 수입 물가도 같이 출렁일 수 있어."
+      "title": "유가 4개월 최저, 공급 과잉 전망",
+      "body": "IEA가 내년 공급 과잉을 하루 250만 배럴로 보면서 WTI·브렌트 모두 2% 가까이 내려 8월 초 이후 최저가 됐어. 호르무즈 인근 유조선 공격 소식도 가격을 못 끌어올렸어.",
+      "sowhat": "유가가 계속 내리면 국내 기름값과 물가 부담이 덜어질 수 있어."
+    },
+    {
+      "title": "코스피 5천선 턱걸이, 환율 22원 급등",
+      "body": "외국인이 8거래일 연속 순매도하며 하루 2조 8천억 원을 팔아 코스피가 장중 4,900선까지 밀렸어. 원·달러는 1,344.4원으로 11거래일 만에 1,340원대에 올라섰어.",
+      "sowhat": "환율이 오르면 수입 물가와 해외여행·직구 비용이 같이 올라."
     }
   ],
   "voices": [
     {
-      "who": "알베르토 무살렘",
-      "role": "세인트루이스 연은 총재",
-      "when": "14일 CNBC 인터뷰",
-      "said": "물가를 잡으려면 내년 봄까지 금리를 계속 올려야 하고, 지금 금융 여건은 아직 성장을 누를 만큼 빡빡하지 않다고 했어.",
-      "why": "1월 추가 인상 기대(CME FedWatch 약 85%)를 뒷받침하는 발언이야."
+      "who": "존 윌리엄스",
+      "role": "뉴욕 연은 총재",
+      "when": "15일 연설",
+      "said": "내년에도 금리를 좀 더 올리는 게 적절할 것 같다고 했고, 물가가 2%로 돌아오는 건 2029년쯤으로 봤어.",
+      "why": "긴축이 길어질 수 있다는 신호라 1월 인상 기대를 뒷받침해."
     },
     {
       "who": "도널드 트럼프",
       "role": "미국 대통령",
-      "when": "14일 G20 개막 연설",
-      "said": "관세 등 성장 정책으로 경제 호황을 이뤘다고 했고, 시 주석을 친구라 부르며 미국산 원유를 중국에서 정제하는 에너지 협력을 논의하겠다고 했어.",
-      "why": "미중 정상 만남에서 무역 휴전 연장 기대를 키우는 대목이야."
+      "when": "15일 G20 정상회의",
+      "said": "AI를 국제적으로 규제하자는 데 반대했고, 미국산 원유를 중국에서 정제하는 구상도 다시 꺼냈어.",
+      "why": "중국·유럽과 각을 세우는 모습이라 미중 만찬 결과에 관심이 더 쏠려."
     },
     {
-      "who": "시진핑",
-      "role": "중국 국가주석",
-      "when": "14일 G20 본회의 연설",
-      "said": "보호주의로는 신산업도 일자리도 지킬 수 없고, 무역 불균형은 교역 제한이 아니라 협력 확대로 풀어야 한다고 했어.",
-      "why": "관세를 직접 언급하진 않았지만 미국 관세 정책을 겨냥한 걸로 해석돼."
+      "who": "이재명",
+      "role": "대한민국 대통령",
+      "when": "15일 G20 계기 시진핑 주석과 회동",
+      "said": "16분간 만나 내년 수교 35주년 교류 확대를 제안하고 한반도 평화를 위한 중국의 역할을 당부했어.",
+      "why": "한중 관계 안정은 대중 수출과 공급망에 우호적인 재료야."
     }
   ],
   "schedule": [
     {
-      "time": "오늘 11:00",
-      "stars": 2,
-      "title": "중국 11월 산업생산·소매판매",
-      "detail": "중국 소비 회복 여부, 국내 수출주 영향"
+      "time": "오늘 오전",
+      "stars": 3,
+      "title": "트럼프-시진핑 만찬 결과 (현지 15일 저녁)",
+      "detail": "1월 10일 끝나는 무역 휴전 연장 여부"
     },
     {
       "time": "오늘 22:30",
       "stars": 3,
-      "title": "미국 11월 생산자물가(PPI)",
-      "detail": "전월 대비 소폭 하락 예상, 10월은 0.3% 상승"
-    },
-    {
-      "time": "내일 오전",
-      "stars": 3,
-      "title": "트럼프-시진핑 회담·만찬 (현지 15일)",
-      "detail": "무역 휴전 연장, 반도체·희토류 수출통제"
-    },
-    {
-      "time": "내일 22:30",
-      "stars": 3,
       "title": "미국 11월 소매판매",
-      "detail": "소비가 강하면 1월 인상 기대가 커질 수 있어"
+      "detail": "전월 대비 0.0% 예상"
     },
     {
-      "time": "17일 밤",
+      "time": "오늘 23:15",
+      "stars": 1,
+      "title": "미국 11월 산업생산",
+      "detail": "제조업 경기 온도 확인"
+    },
+    {
+      "time": "오늘 밤",
+      "stars": 2,
+      "title": "보먼 연준 부의장 발언",
+      "detail": "1월 인상 힌트가 나올지"
+    },
+    {
+      "time": "내일 밤",
       "stars": 2,
       "title": "영란은행·ECB 금리 결정",
-      "detail": "ECB 인상 예상, 영란은행은 의견 갈림"
+      "detail": "둘 다 인상 가능성이 거론돼"
     },
     {
       "time": "18일 새벽",
       "stars": 2,
-      "title": "마이크론 실적·러트닉 상원 청문회",
-      "detail": "메모리 업황, 엔비디아 칩 중국 유입 문제"
+      "title": "마이크론 실적",
+      "detail": "메모리 업황, 국내 반도체주 영향"
     },
     {
       "time": "18일 낮",
       "stars": 3,
       "title": "일본은행 금리 결정",
-      "detail": "1.25%→1.50% 인상 예상"
+      "detail": "인상 예상, 엔화 움직임 주목"
     }
   ],
-  "scheduleNote": "PPI가 예상보다 높으면 1월 추가 인상 기대가 더 굳어질 수 있고, 낮으면 금리 부담이 조금 누그러질 수 있어.",
+  "scheduleNote": "소매판매가 예상보다 강하면 1월 인상 기대가 더 굳어질 수 있고, 약하면 경기 둔화 걱정 쪽으로 무게가 옮겨갈 수 있어.",
   "term": {
-    "word": "수익률 곡선 평탄화 (Yield Curve Flattening)",
-    "body": "보통은 오래 빌려줄수록 이자를 더 받으니까 장기 금리가 단기 금리보다 높아. 그 차이가 점점 줄어드는 게 평탄화인데, 시장이 지금은 금리가 높아도 앞으로 경기가 식을 거라고 본다는 신호로 읽혀. 지금 미국 2년·10년물 차이가 2년 만에 가장 작아."
+    "word": "잉여현금흐름 (Free Cash Flow)",
+    "body": "회사가 장사로 번 현금에서 공장이나 데이터센터 같은 설비에 쓴 돈을 빼고 실제로 남는 돈이야. 월급에서 꼭 나갈 돈 빼고 남는 여윳돈 같은 거지. 오라클은 매출은 잘 늘었는데 이게 -244억 달러라서 시장이 걱정하는 거야."
   },
   "sources": [
     {
-      "title": "뉴스핌 - 뉴욕증시, AI주 약세·오라클 실적 경계에 하락",
-      "url": "https://www.newspim.com/news/view/20261215000016"
+      "title": "Vista Partners - Stock Market Today, December 15, 2026",
+      "url": "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/"
     },
     {
-      "title": "뉴스핌 - [채권/외환] 美 국채 수익률 하락·달러 21개월래 최고치 부근",
-      "url": "https://www.newspim.com/news/view/20261215000029"
+      "title": "Reuters - Trading Day: S&P 500 posts lowest close since April",
+      "url": "https://d2233.cms.socastsrm.com/2026/12/15/trading-day-sp-500-posts-lowest-close-since-april/"
     },
     {
-      "title": "뉴스1 - [뉴욕마감] 나스닥 1.2% 하락",
-      "url": "https://www.news1.kr/world/international-economy/6386686"
+      "title": "The Circuitry - Brent settles at $83.17 and WTI at $76.08",
+      "url": "https://thecircuitry.to/article/brent-settles-at-8317-and-wti-at-7608-four-month-lows-mxp7xtyw"
     },
     {
-      "title": "한국경제 - 뉴욕증시 1%대 하락…오라클 장 마감 후 강세",
-      "url": "https://www.hankyung.com/article/202612159721i"
+      "title": "Invezz - Brent hits lowest since early August as surplus fears bite",
+      "url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/"
     },
     {
-      "title": "Vista Partners - Daily Market Summary, Dec 14, 2026",
-      "url": "https://vistapglobal.com/stocks-reverse-hard-as-tech-and-banks-drag-with-oracle-earnings-and-the-fed-rate-path-in-focus-daily-market-summary-for-monday-december-14-2026-amc-ant-eprx-googl-meta-modd-mu-orcl-ser/"
+      "title": "서울신문 - 코스피 2.36% 급락해 5010.04 마감",
+      "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/15/20261215500167"
     },
     {
-      "title": "서울신문 - 코스피 5131.24 마감",
-      "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/14/20261214500235"
+      "title": "베타뉴스 - 원·달러 환율 22.1원 급등 1344.4원",
+      "url": "https://www.betanews.net/article/view/beta202612150191"
     },
     {
-      "title": "베타뉴스 - 원·달러 환율 1322.3원 마감",
-      "url": "https://www.betanews.net/article/view/beta202612140175"
+      "title": "이투데이 - 엔비디아, '합법 AI 칩'도 공급 중단",
+      "url": "https://www.etoday.co.kr/news/view/2661264"
     },
     {
-      "title": "SBS - 트럼프 '관세로 호황' 시진핑 '보호주의 안돼'",
-      "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008892864"
+      "title": "We Are Savers - Fed's Williams says further tightening likely in 2027",
+      "url": "https://wearesavers.com/world/us/2026/12/15/fed-williams-further-rate-tightening-2027"
     },
     {
-      "title": "아시아경제 - 트럼프·시진핑, G20서 경제 협력 강조",
-      "url": "https://view.asiae.co.kr/article/2026121504165823887"
+      "title": "Al Jazeera - Trump, Xi set for 4th meet of 2026",
+      "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer"
     },
     {
-      "title": "뉴스1 - 시진핑, 트럼프 안방서 '보호주의는 누구도 지키지 못해'",
-      "url": "https://www.news1.kr/world/usa-canada/6386659"
+      "title": "시대일보 - 이 대통령, 시진핑과 16분 회동",
+      "url": "https://www.sidae.com/article/2026121607102480589"
     }
   ]
 }
