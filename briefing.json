@@ -1,106 +1,214 @@
 {
-  "date": "2026-12-21",
-  "dateLabel": "12월 21일 (월)",
-  "headline": "성탄절 낀 짧은 한 주 시작이야. 뉴욕은 금요일까지 사흘 반등했지만 넉 달 연속 월간 하락 위기라 수요일 밤 PCE 물가가 분수령이야.",
-  "recap": null,
-  "alert": "수요일(23일) 밤 10시 반 미국 11월 PCE 물가. 근원 3.3% 예상이고 1월 추가 인상 기대를 가를 변수야.",
+  "date": "2026-12-22",
+  "dateLabel": "12월 22일 (화)",
+  "headline": "뉴욕은 나흘 연속 올랐지만 미 의회의 AI 반도체 수출통제 법안에 장비주가 급락했어. 10년물 금리는 다시 5%를 넘었고 내일 밤 PCE 물가가 관건이야.",
+  "recap": {
+    "title": "어제 짚은 중국 LPR, 예상대로 19개월째 동결이었어",
+    "body": "1년물 3.0%, 5년물 3.5%로 그대로 유지돼서 시장 반응은 거의 없었어. 큰 그림에선 중국이 아직 추가 부양을 서두르지 않는다는 신호로 읽혀."
+  },
+  "alert": "내일(23일) 밤 10시 반 미국 11월 PCE 물가. 근원 3.3% 예상인데 1월 연준 인상 확률(80%대)을 흔들 변수야.",
   "market": [
     {
-      "label": "S&P 500 (18일)",
-      "value": "7,301.33",
-      "change": "+1.46%",
+      "label": "S&P 500",
+      "value": "7,349.16",
+      "change": "+0.66%",
       "dir": "up"
     },
     {
-      "label": "나스닥 (18일)",
-      "value": "24,888.18",
-      "change": "+1.92%",
+      "label": "나스닥",
+      "value": "25,017.28",
+      "change": "+0.52%",
       "dir": "up"
     },
     {
-      "label": "다우 (18일)",
-      "value": "49,574.63",
-      "change": "+1.23%",
+      "label": "다우",
+      "value": "49,799.83",
+      "change": "+0.45%",
       "dir": "up"
+    },
+    {
+      "label": "코스피 (21일)",
+      "value": "5,290.34",
+      "change": "+2.72%",
+      "dir": "up"
+    },
+    {
+      "label": "코스닥 (21일)",
+      "value": "759.19",
+      "change": "+1.64%",
+      "dir": "up"
+    },
+    {
+      "label": "미 국채 10년물",
+      "value": "5.016%",
+      "change": "+3.7bp",
+      "dir": "up"
+    },
+    {
+      "label": "달러인덱스",
+      "value": "106.18",
+      "change": "-0.24%",
+      "dir": "down"
+    },
+    {
+      "label": "원·달러 (21일)",
+      "value": "1,332.4원",
+      "change": "-5.7원",
+      "dir": "down"
+    },
+    {
+      "label": "WTI",
+      "value": "$81.94",
+      "change": "+0.85%",
+      "dir": "up"
+    },
+    {
+      "label": "브렌트유",
+      "value": "$90.61",
+      "change": "+0.66%",
+      "dir": "up"
+    },
+    {
+      "label": "비트코인",
+      "value": "$44,769",
+      "change": "-3.44%",
+      "dir": "down"
     }
   ],
-  "marketNote": "월요일 아침이라 미국 지수는 지난 18일(현지) 뉴욕 마감 기준이야. 코스피·코스닥은 오늘 9시 개장 전이고, 금리·달러·환율·유가·비트코인은 오늘 아침 새로 확인된 수치가 없어 뺐어.",
+  "marketNote": "미국 지수·금리·달러·유가는 21일(현지) 뉴욕 마감 기준이야. 코스피·코스닥·원달러는 21일 서울 마감(오늘 9시 개장 전), 비트코인은 21일 미 장 마감 무렵 시세라 출처마다 조금 달라.",
   "news": [
     {
-      "title": "뉴욕 사흘 연속 반등으로 한 주 마감",
-      "body": "미중이 반도체 등을 두고 건설적으로 대화했다는 소식과 예상보다 좋은 소비자심리 지표에 기술주가 강세를 보였어. 나스닥은 1.9%, S&P 500은 1.5% 올라 7,300선을 되찾았어.",
-      "sowhat": "미국 기술주 반등은 오늘 우리 반도체주 출발에도 영향을 줄 수 있어."
+      "title": "미 의회, AI 반도체 수출통제 법안 처리",
+      "body": "상원에 이어 하원도 만장일치로 통과시켜 트럼프 대통령 서명만 남았다는 보도야. 장비 판매뿐 아니라 유지보수까지 막는 내용이라 어플라이드머티리얼즈·램리서치·KLA가 급락했고 삼성전자·SK하이닉스도 프리마켓에서 1%대 약세였어.",
+      "sowhat": "동맹국 동참 조항이 있어서 국내 반도체 장비 업체에도 불똥이 튈 수 있어."
     },
     {
-      "title": "그래도 넉 달 연속 월간 하락 위기",
-      "body": "S&P 500은 10월 6일 고점보다 약 8% 낮고 이대로 끝나면 넉 달 연속 월간 하락이야. 전문가들은 아직 위기를 벗어났다고 보긴 이르다는 반응이야.",
-      "sowhat": "연말 분위기는 이번 주 물가 지표에 따라 크게 갈릴 수 있어."
+      "title": "뉴욕 나흘 연속 상승, 10월 이후 최장",
+      "body": "알파벳(+2.7%)·브로드컴 등 AI 대형주가 다시 매수세를 받으면서 S&P 500이 사상 최고치에서 6% 이내로 돌아왔어. 반면 나스닥100에 첫 편입된 앤트로픽은 4% 넘게 빠졌어.",
+      "sowhat": "연말 산타 랠리 기대가 살아나는 중이지만 반도체 업종은 규제 리스크가 발목을 잡고 있어."
     },
     {
-      "title": "연준 올해 두 번째 인상, 시장은 내년 두 번 더",
-      "body": "연준이 12월에 금리를 0.25%p 올려 4.00~4.25%가 됐고 시장은 2027년 두 번 정도 추가 인상을 반영하고 있어. 미국 2년물 금리가 5년물을 살짝 웃도는 역전도 약 2년 만에 나타났대.",
-      "sowhat": "미국 고금리가 길어지면 달러 강세와 국내 대출 금리 부담으로 이어질 수 있어."
+      "title": "미 10년물 금리 다시 5% 돌파",
+      "body": "10년물이 5.016%로 9일 이후 처음 5% 위에서 마감했고 나흘 연속 올랐어. CME 페드워치에선 1월 0.25%p 인상 확률이 80%대로 반영돼 있어.",
+      "sowhat": "미국 고금리가 길어질수록 국내 대출 금리와 환율에도 부담이 이어질 수 있어."
     },
     {
-      "title": "미중 반도체 갈등 완화 기대",
-      "body": "이번 주 미중 대화가 반도체 등 현안에서 건설적이었다는 평가가 나오며 관계 불확실성이 줄었어. 금요일 뉴욕 기술주 상승의 주요 이유 중 하나였어.",
-      "sowhat": "갈등이 누그러지면 우리 반도체 수출 기업의 불확실성도 줄 수 있어."
+      "title": "중동 불안에 유가 강세 지속",
+      "body": "후티 반군의 사우디 항구 공격과 이란의 유조선 공격이 이어지면서 브렌트유가 90달러 선에서 소폭 올랐어. 지난주에만 브렌트 6%, WTI 5% 넘게 뛰었대.",
+      "sowhat": "유가가 버티면 국내 휘발유값과 물가에 다시 압력이 될 수 있어."
+    },
+    {
+      "title": "코스피 2.7% 급등, 현대차 15% 폭등",
+      "body": "현대차가 15% 넘게 오르고 삼성전자도 4% 넘게 상승하면서 코스피가 5,290선에 마감했어. 외국인은 12거래일 연속 팔았지만 기관이 1조3천억 원 넘게 사들였어.",
+      "sowhat": "이달 1~20일 수출이 83.5% 늘어난 것도 버팀목이지만 오늘은 반도체 규제 소식이 변수야."
     }
   ],
-  "voices": [],
+  "voices": [
+    {
+      "who": "하워드 러트닉",
+      "role": "미국 상무장관",
+      "when": "17일 의회 증언",
+      "said": "중국 반도체 수출 관련 결정의 책임이 베선트 재무장관과 그리어 무역대표에게 있다고 했어.",
+      "why": "엔비디아 칩 대중 수출 통제를 놓고 정부 안 엇박자가 공개적으로 드러났어."
+    },
+    {
+      "who": "스콧 베선트",
+      "role": "미국 재무장관",
+      "when": "18일 반박 발언",
+      "said": "싱가포르 업체 메가스피드의 블랙리스트 지정을 재무부는 지지했는데 상무부가 막았다고 맞받았어.",
+      "why": "칩 밀수 의혹 업체 제재를 둘러싼 갈등이라 수출통제 강도에 대한 불확실성을 키웠어."
+    },
+    {
+      "who": "도널드 트럼프",
+      "role": "미국 대통령",
+      "when": "18일 마러라고 기자 문답",
+      "said": "러트닉과 베선트가 만나 반도체 수출을 둘러싼 이견을 정리했고 둘이 결국 비슷한 얘기를 한 거라고 말했어.",
+      "why": "내각 갈등은 봉합됐지만 의회 통과 법안에 서명할지가 반도체주의 다음 변수야."
+    }
+  ],
   "schedule": [
     {
-      "time": "오늘 10:15",
+      "time": "내일 00:00",
       "stars": 2,
-      "title": "중국 대출우대금리(LPR)",
-      "detail": "1년물·5년물 금리 발표"
+      "title": "미국 12월 소비자신뢰지수",
+      "detail": "컨퍼런스보드 발표, 연말 소비 심리 확인"
     },
     {
-      "time": "수 22:30",
+      "time": "내일 22:30",
       "stars": 3,
-      "title": "미국 11월 PCE 물가",
-      "detail": "근원 PCE 전년비 3.3% 예상(로이터 조사)"
+      "title": "미국 11월 PCE 물가·3분기 GDP 확정치",
+      "detail": "근원 PCE 전년비 3.3% 예상, GDP 4.3% 예상, 내구재 주문도 함께"
     },
     {
-      "time": "이번 주",
-      "stars": 2,
-      "title": "미국 소비자신뢰지수·3분기 GDP",
-      "detail": "연휴 주간 함께 나오는 지표"
-    },
-    {
-      "time": "목",
+      "time": "목 00:00",
       "stars": 1,
-      "title": "산타 랠리 기간 시작",
-      "detail": "24일~1월 5일, 1950년 이후 평균 1.2% 상승"
+      "title": "미국 11월 신규주택판매",
+      "detail": "고금리 속 주택 수요 점검"
+    },
+    {
+      "time": "목 22:30",
+      "stars": 1,
+      "title": "미국 주간 신규 실업수당 청구",
+      "detail": "이날 뉴욕증시는 오후 1시(한국 25일 03:00) 조기 폐장"
     },
     {
       "time": "금",
       "stars": 1,
       "title": "성탄절 휴장",
       "detail": "미국·한국 증시 휴장"
+    },
+    {
+      "time": "1월 10일",
+      "stars": 2,
+      "title": "미중 무역 휴전 만료",
+      "detail": "수출통제 법안과 맞물려 연장 여부 주목"
     }
   ],
-  "scheduleNote": "PCE가 예상보다 높으면 1월 인상 걱정에 금리·달러가 오를 수 있고, 낮으면 긴축 부담이 줄며 산타 랠리 기대가 살아날 수도 있어.",
+  "scheduleNote": "PCE가 예상보다 높으면 1월 인상 확률이 더 올라 금리·달러가 뛸 수 있고, 낮으면 긴축 부담이 줄며 산타 랠리 기대에 힘이 실릴 수도 있어.",
   "term": {
-    "word": "약세장 (Bear Market)",
-    "body": "주가가 고점에서 20% 넘게 떨어져 비관적인 분위기가 이어지는 상태야. 곰이 앞발을 아래로 내려치는 모습에서 이름이 왔대. 지금 S&P 500은 고점 대비 약 8% 하락이라 약세장은 아니지만 산타 랠리가 없으면 약세장이 따라오곤 했다는 분석도 있어."
+    "word": "수출통제 (Export Control)",
+    "body": "나라가 안보 등을 이유로 특정 물건이나 기술을 다른 나라에 못 팔게 막거나 허가를 받게 하는 거야. 미국은 첨단 AI 칩과 반도체 장비가 중국으로 넘어가지 않게 이걸 쓰고 있어서, 관련 기업 매출과 주가에 바로 영향을 줘."
   },
   "sources": [
     {
-      "title": "SBS Biz - 뉴욕증시, 기술주 강세에 사흘 연속 상승…나스닥 1.9%↑",
-      "url": "https://biz.sbs.co.kr/amp/article/20000353844"
+      "title": "AP(Yahoo Finance) - How major US stock indexes fared Monday 12/21/2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html"
     },
     {
-      "title": "Reuters(Kitco) - Wall St Week Ahead: Inflation data headlines holiday-shortened week",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
+      "title": "AP - US stocks roll to another gain and Wall Street's longest winning streak since October",
+      "url": "https://www.thenewpulsefm.com/2026/12/21/20158/"
     },
     {
-      "title": "Stocktwits - Bond markets signal potential Fed pivot even as Kashkari sticks to hawkish stance",
-      "url": "https://stocktwits.com/news-articles/markets/equity/gary-black-fed-rate-cuts-neel-kashkari-inflation-treasury-yields/cN5vWTLR9Cc"
+      "title": "이데일리 - 뉴욕증시, 산타랠리 기대에 나흘째 상승…반도체 장비주 급락",
+      "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=02476406645681144"
     },
     {
-      "title": "investingLive - Fed's Kashkari says inflation is still way too high",
-      "url": "https://investinglive.com/central-banks/fed-s-kashkari-says-inflation-is-still-way-too-high-after-two-hikes-more-seen-in-2027/"
+      "title": "뉴데일리 - 美증시, 반도체 빼고 산타랠리…삼전닉스 프리장 약세",
+      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250027.html"
+    },
+    {
+      "title": "뉴스핌 - [채권/외환] 10년물 금리 5% 돌파…달러는 약세",
+      "url": "https://www.newspim.com/news/view/20261222000057"
+    },
+    {
+      "title": "파이낸셜뉴스 - [국제유가] 한산한 거래 속 소폭 상승 마감",
+      "url": "https://www.fnnews.com/news/202612220629196798"
+    },
+    {
+      "title": "한국경제TV - 현대차 끌고 삼성전자 밀고...코스피 5,300 턱밑 마감",
+      "url": "https://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612210188"
+    },
+    {
+      "title": "Reuters(Business Recorder) - Trump says Bessent, Lutnick 'straightened out' China chip export dispute",
+      "url": "https://www.brecorder.com/news/40454416/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute"
+    },
+    {
+      "title": "Political.org - House takes up AI chip export controls package",
+      "url": "https://political.org/2026/12/20/house-returns-monday-for-final-votes-of-2026-taking-up-ai-chip-export-controls-package/"
+    },
+    {
+      "title": "Xinhua - China's loan prime rates remain unchanged",
+      "url": "https://english.news.cn/20261221/d7d5667b7366409ca9de13f066a82cf4/c.html"
     }
   ]
 }
