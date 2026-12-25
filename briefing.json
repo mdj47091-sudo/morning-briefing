@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-25",
-  "dateLabel": "12월 25일 (금)",
-  "headline": "트럼프가 하루 만에 입장을 바꿔 반도체 수출통제법에 서명하겠다고 했어. 뉴욕은 무역휴전 확정에 다우가 0.9% 가까이 올랐지만 반도체주는 약세였어.",
+  "date": "2026-12-26",
+  "dateLabel": "12월 26일 (토)",
+  "headline": "근원 PCE가 3년 만에 최고로 나오고 반도체 수출통제법이 통과된 한 주였어. 그래도 무역휴전 연장 덕에 S&P 500은 7,400선 위에서 성탄 연휴를 맞았어.",
   "recap": {
-    "title": "어제 짚은 반도체 수출통제법, 트럼프가 '서명하겠다'로 돌아섰어",
-    "body": "24일 NBC 전화 인터뷰에서 문제가 많을 수 있는 법이지만 거부권은 쓰지 않고 넘어오는 대로 서명하겠다고 했어. 필라델피아 반도체지수는 0.9% 내렸지만 S&P 500은 무역휴전 확정에 0.7% 올랐어."
+    "title": "어제 짚은 트럼프의 칩법 서명, 성탄 연휴라 아직 소식이 없어",
+    "body": "24일 NBC 인터뷰에서 거부권 없이 넘어오는 대로 서명하겠다고 한 입장 그대로야. 중국은 법안이 시행되면 반격하겠다고 경고했고, 희토류 수출 제한 카드를 검토 중이라는 보도가 나왔어."
   },
-  "alert": "오늘은 성탄절이라 한·미 증시 모두 휴장이야. 트럼프의 실제 서명 시점과 중국의 희토류 맞대응 여부, 그리고 31일 새벽 FOMC 의사록이 다음 관전 포인트야.",
+  "alert": "28일 월요일 한·미 증시 재개장, 그리고 31일 새벽 4시 12월 FOMC 의사록이 다음 주 최대 관전 포인트야.",
   "market": [
     {
-      "label": "S&P 500",
+      "label": "S&P 500 (24일)",
       "value": "7,430.93",
       "change": "+0.71%",
       "dir": "up"
     },
     {
-      "label": "나스닥",
+      "label": "나스닥 (24일)",
       "value": "25,187.15",
       "change": "+0.63%",
       "dir": "up"
     },
     {
-      "label": "다우",
+      "label": "다우 (24일)",
       "value": "50,539.15",
       "change": "+0.86%",
       "dir": "up"
@@ -45,62 +45,56 @@
       "dir": "flat"
     },
     {
-      "label": "달러인덱스",
-      "value": "106.2~106.4",
-      "change": "보합",
-      "dir": "flat"
-    },
-    {
       "label": "원·달러 (24일)",
       "value": "1,335.4원",
       "change": "-3.5원",
       "dir": "down"
     },
     {
-      "label": "WTI",
+      "label": "WTI (24일)",
       "value": "$80.93",
       "change": "-0.44%",
       "dir": "down"
     },
     {
-      "label": "브렌트유",
+      "label": "브렌트유 (24일)",
       "value": "$90.80",
       "change": "-0.17%",
       "dir": "down"
     },
     {
       "label": "비트코인",
-      "value": "$49,267",
-      "change": "+5.77%",
+      "value": "약 $49,400",
+      "change": "반등",
       "dir": "up"
     }
   ],
-  "marketNote": "미국 지수는 24일(현지) 조기 폐장 마감, 10년물은 장 후반 호가 기준이야. 달러인덱스는 24일 장중 범위(Newsquawk), 코스피·코스닥·원달러는 24일 서울 마감, 유가는 2월물 정산가, 비트코인은 24일 15:15 UTC 시세(24시간 변동)야. 25일은 한·미 증시 휴장이야.",
+  "marketNote": "25일 성탄절로 한·미 증시가 휴장해 지수·유가·환율은 24일 마감 기준이야. 10년물은 26일 오전 호가(토큰포스트 기준 약 5.03%), 비트코인은 26일 아침 시세 헤드라인 기준이야. 주간 등락률은 확인된 자료가 없어 넣지 않았어.",
   "news": [
     {
-      "title": "트럼프, 반도체 수출통제법 '곧 서명'…거부권 안 써",
-      "body": "하루 전 거부권을 내비쳤던 트럼프가 NBC 인터뷰에서 법안이 넘어오는 대로 서명하겠다고 했어. 의회가 만장일치로 통과시켜 거부해도 뒤집힐 가능성이 컸다는 분석이 나와.",
-      "sowhat": "엔비디아·삼성전자·SK하이닉스 등 중국 매출이 걸린 반도체주엔 부담 요인이야."
+      "title": "美 근원 PCE 3.4%, 3년 만에 최고",
+      "body": "11월 근원 PCE 물가가 전년 대비 3.4% 올라 예상(3.3%)을 웃돌았고, 2023년 11월 이후 가장 높았어. 헤드라인 PCE도 3.8%로 예상보다 0.1%p 높았어.",
+      "sowhat": "연준의 내년 추가 인상 가능성이 커지면 달러 강세로 환율·대출금리에 부담이 될 수 있어."
     },
     {
-      "title": "미·중 무역휴전 7월 10일까지 연장, 중국도 공식 확인",
-      "body": "베선트 재무장관과 그리어 USTR이 발표한 6개월 연장을 중국 상무부가 확인했어. 이 소식에 다우가 이틀 연속 5만 선 위에서 마감했어.",
-      "sowhat": "관세 재격화 걱정을 내년 여름까지 미룬 거라 수출 의존도가 큰 한국엔 호재야."
+      "title": "美 의회, 대중 반도체 수출통제법 만장일치 통과",
+      "body": "첨단 AI 칩과 노광장비 등 핵심 장비의 중국 판매를 막고 동맹국에도 동참을 요구하는 5개 법안 묶음이야. 통과 직후 반도체 장비주가 4~6% 급락했어.",
+      "sowhat": "동맹국 동참 조항 때문에 삼성전자·SK하이닉스의 중국 사업도 영향권이야."
     },
     {
-      "title": "중국, 칩 법안에 '단호한 반격' 경고…희토류 카드 거론",
-      "body": "주미 중국대사관은 법안을 멈추지 않으면 단호히 맞대응하겠다고 했고, 로이터는 중국이 광범위한 희토류 수출통제를 검토 중이라고 전했어. 미국 희토류주는 장 마감 뒤에도 3~5% 올랐어.",
-      "sowhat": "희토류 공급이 막히면 전기차·반도체 등 국내 제조업 원가에도 영향이 갈 수 있어."
+      "title": "중국, 희토류 수출 전면 금지까지 검토",
+      "body": "로이터는 중국이 희토류 수출 중단이나 해외 장비업체까지 규제하는 방안을 검토 중이라고 전했어. 중국은 정제 희토류의 91%를 생산해.",
+      "sowhat": "공급이 막히면 전기차·반도체 등 국내 제조업 원가가 오를 수 있어."
     },
     {
-      "title": "코스피 5240선 마감, 기관 1.5조 순매수",
-      "body": "외국인은 3,929억 원 순매도했지만 기관이 1조5,443억 원을 사들이며 지수를 0.44% 끌어올렸어. 초과 세수로 만든 미래대응기금이 운용을 시작한 영향도 있다는 분석이야.",
-      "sowhat": "외국인 매도를 국내 기관 자금이 받치는 구도가 연말까지 이어질지 볼 만해."
+      "title": "미·중 무역휴전 내년 7월 10일까지 연장",
+      "body": "미국 재무장관과 USTR이 발표하고 중국 상무부가 확인한 6개월 연장이야. 이 소식에 다우가 5만 선 위에서 마감했어.",
+      "sowhat": "관세 재격화 걱정을 여름까지 미룬 거라 수출 비중이 큰 한국엔 숨 돌릴 틈이야."
     },
     {
-      "title": "국제유가 약보합, 올해 40%대 상승 전망",
-      "body": "중동 긴장이 누그러지고 걸프 원유 수출이 전쟁 전 수준을 거의 회복하면서 WTI가 80달러대 후반에서 소폭 내렸어. 로이터는 올해 WTI가 40%, 브렌트가 48% 오를 것으로 봤어.",
-      "sowhat": "공급 과잉 우려가 이어지면 내년 초 국내 기름값 부담이 줄어들 수 있어."
+      "title": "코스피 5,240선, 기관이 1.5조 순매수",
+      "body": "24일 외국인이 3,900억 원어치 팔았지만 기관이 1조5천억 원 넘게 사들이며 지수를 끌어올렸어. 28일 월요일에 다시 문을 열어.",
+      "sowhat": "외국인 매도를 국내 기관이 받치는 구도가 연말까지 이어질지 볼 만해."
     }
   ],
   "voices": [
@@ -108,49 +102,43 @@
       "who": "도널드 트럼프",
       "role": "미국 대통령",
       "when": "24일 NBC 전화 인터뷰",
-      "said": "반도체 수출통제법이 많은 문제를 일으킬 수 있다면서도 거부권은 행사하지 않고 넘어오는 즉시 서명하겠다고 했어.",
-      "why": "전날 거부권 시사에서 하루 만에 바뀌면서 반도체지수가 0.9% 하락했어."
+      "said": "반도체 수출통제법이 문제를 일으킬 수 있다면서도 거부권은 쓰지 않고 넘어오는 대로 서명하겠다고 했어.",
+      "why": "전날 '두고 보겠다'에서 하루 만에 바뀌며 반도체주가 약세를 보였어."
     },
     {
       "who": "도널드 트럼프",
       "role": "미국 대통령",
-      "when": "23~24일 소셜미디어 (Newsquawk 보도)",
-      "said": "가장 큰 문제는 중국이 아니라 연준이라며 연준의 금리 인상을 터무니없다고 비판했어.",
-      "why": "10년물이 5%대인 고금리 속에서 백악관과 연준의 신경전이 이어질 수 있다는 신호야."
+      "when": "23~24일 소셜미디어",
+      "said": "가장 큰 문제는 중국이 아니라 연준이라며 금리 인상을 강하게 비판했어.",
+      "why": "10년물 5%대 고금리 속에 백악관과 연준의 신경전이 이어질 수 있다는 신호야."
     },
     {
       "who": "중국 상무부·주미 중국대사관",
       "role": "중국 정부",
-      "when": "22일 상무부 문답, 24일 대사관 성명",
-      "said": "미국이 법안을 밀어붙이면 반드시 반격 조치를 취하겠다고 했고, 대사관도 법안 중단을 촉구했어.",
-      "why": "희토류 수출통제 같은 보복 카드가 나오면 공급망 불안이 다시 커질 수 있어."
+      "when": "22일 상무부, 24일 대사관 성명",
+      "said": "미국이 법안을 밀어붙이면 반드시 반격하겠다며 법안 중단을 촉구했어.",
+      "why": "희토류 같은 보복 카드가 나오면 공급망 불안이 다시 커질 수 있어."
     },
     {
-      "who": "우에다 가즈오",
-      "role": "일본은행 총재",
-      "when": "24일 발언 (Newsquawk 보도)",
-      "said": "일본 경제가 완만하게 회복됐다고 평가했어.",
-      "why": "달러당 160엔을 넘는 엔화 약세 속에 일본은행의 추가 움직임에 관심이 쏠려."
+      "who": "베스 해먹",
+      "role": "클리블랜드 연은 총재",
+      "when": "17일 링크드인 글",
+      "said": "물가를 제때 목표로 되돌리려면 내년에 금리를 몇 차례 더 올려야 할 거라고 했어.",
+      "why": "근원 PCE가 3년 만에 최고로 나오면서 이 매파적 시각에 힘이 실렸어."
     }
   ],
   "schedule": [
     {
-      "time": "오늘 종일",
-      "stars": 1,
-      "title": "성탄절 휴장 (한국·미국·유럽)",
-      "detail": "일본 11월 실업률·12월 도쿄 CPI 발표"
+      "time": "12월 28일",
+      "stars": 2,
+      "title": "한·미 증시 거래 재개",
+      "detail": "성탄 연휴 뒤 올해 마지막 거래 주간 시작"
     },
     {
       "time": "미정",
       "stars": 3,
       "title": "트럼프, 반도체 수출통제법 서명",
-      "detail": "법안 송부 즉시 서명 예고, 중국 대응 주목"
-    },
-    {
-      "time": "12월 28일",
-      "stars": 1,
-      "title": "뉴욕증시 거래 재개 · 영국 휴장",
-      "detail": "한국 증시도 28일 재개장"
+      "detail": "서명 시점과 중국의 희토류 대응 주목"
     },
     {
       "time": "12월 31일 04:00",
@@ -177,27 +165,43 @@
       "detail": "1월 FOMC 인상 여부 가늠할 핵심 지표"
     }
   ],
-  "scheduleNote": "FOMC 의사록에서 빠른 추가 인상 목소리가 많았다면 금리·달러가 다시 오를 수 있고, 속도 조절론이 우세했다면 연말 산타 랠리에 힘이 실릴 가능성도 있어.",
+  "scheduleNote": "FOMC 의사록에서 빠른 추가 인상 목소리가 많았다면 금리·달러가 다시 오를 수 있고, 속도 조절론이 우세했다면 연말 랠리에 힘이 붙을 가능성도 있어.",
   "term": {
-    "word": "희토류 (Rare Earth Elements)",
-    "body": "스마트폰, 전기차 모터, 반도체 장비 등에 꼭 들어가는 17가지 특수 금속 원소를 묶어 부르는 말이야. 땅속에 꽤 있지만 캐고 정제하기가 까다로워서 중국이 생산과 가공을 거의 장악하고 있어서, 무역 분쟁 때마다 중국의 보복 카드로 거론돼."
+    "word": "끈적한 인플레이션 (Sticky Inflation)",
+    "body": "물가가 한번 오르면 꿀처럼 들러붙어 잘 안 내려오는 현상이야. 집세나 서비스 가격처럼 한번 오르면 좀처럼 안 떨어지는 품목이 주범이라, 근원 PCE가 3년 만에 최고로 나온 것도 이 끈적함 때문이고 연준이 쉽게 긴장을 못 푸는 이유야."
   },
   "sources": [
     {
-      "title": "The Company Chronicle - Stocks end the Christmas Eve half-day higher",
-      "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
+      "title": "머니투데이 - 3년 만에 최고 찍은 美 근원 물가…내년 추가 금리 인상 힘 실린다",
+      "url": "https://www.mt.co.kr/world/2026/12/24/2026122401570697644"
     },
     {
-      "title": "StockTitan - Stock Market Today, December 24, 2026",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+      "title": "Asia Times - US AI chip bill tightens squeeze as rare earth truce nears end",
+      "url": "https://asiatimes.com/2026/12/us-ai-chip-bill-tightens-squeeze-as-rare-earth-truce-nears-end/"
     },
     {
-      "title": "Motley Fool - Stock Market Today, Dec. 24",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+      "title": "StockAnalysis - China considers rare earth export ban if US chip curbs bill becomes law",
+      "url": "https://stockanalysis.com/news/china-weighs-rare-earth-export-ban-chip-bill/"
+    },
+    {
+      "title": "Briefs - Cleveland Fed president says more rate hikes likely next year",
+      "url": "https://www.briefs.co/news/cleveland-fed-president-says-more-rate-hikes-likely-next-yea/"
+    },
+    {
+      "title": "뉴시스 - [주간 뉴욕증시] 산타 랠리 기대 속 물가지표·대중 반도체 규제 변수",
+      "url": "https://www.newsis.com/view/NISX20261221_0003916885"
+    },
+    {
+      "title": "토큰포스트 - 시세브리핑",
+      "url": "https://www.tokenpost.kr/news/briefing/459622"
     },
     {
       "title": "SBS - 트럼프 \"칩 수출통제 법안에 서명…거부권 행사 않을 것\"",
       "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909339"
+    },
+    {
+      "title": "The Company Chronicle - Stocks end the Christmas Eve half-day higher",
+      "url": "https://thecompanychronicle.com/story/stocks-close-early-trade-truce-december-24-2026"
     },
     {
       "title": "세계일보 - [마감시황] 코스피 5246.43 상승 마감",
@@ -206,22 +210,6 @@
     {
       "title": "이투데이 - 국제유가, 이란전 긴장 완화 속 약보합",
       "url": "https://www.etoday.co.kr/news/view/2665336"
-    },
-    {
-      "title": "SBS Biz - 中상무부, 美 반도체 수출통제법 \"반드시 반격할 것\"",
-      "url": "https://biz.sbs.co.kr/amp/article/20000354436"
-    },
-    {
-      "title": "StockNow(Newsquawk) - 미국 개장 전 일일 뉴스 2026년 12월 24일",
-      "url": "https://stocknow.ai/ko/breaking-news/z9je1tnmcb90slgppew429h0/%EB%AF%B8%EA%B5%AD-%EA%B0%9C%EC%9E%A5-%EC%A0%84-%EC%9D%BC%EC%9D%BC-%EB%89%B4%EC%8A%A4-2026%EB%85%84-12%EC%9B%94-24%EC%9D%BC"
-    },
-    {
-      "title": "Thrive in Markets - Economic calendar week of Dec 28, 2026",
-      "url": "https://thriveinmarkets.com/calendar/2026-12-28/"
-    },
-    {
-      "title": "Crypto Economy - Bitcoin price ticker",
-      "url": "https://crypto-economy.com/bitcoin-reclaims-50k-but-traders-are-still-bracing-for-a-christmas-crash/"
     }
   ]
 }
