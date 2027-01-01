@@ -1,8 +1,8 @@
 {
-  "date": "2027-01-01",
-  "engine": "edge",
-  "voice": "ko-KR-HyunsuMultilingualNeural",
-  "bytes": 1269360,
+  "date": "2027-01-02",
+  "engine": "gtts",
+  "voice": "gtts-ko",
+  "bytes": 2304768,
   "samples": [],
-  "generatedAt": "2026-12-31T23:40:37+00:00"
+  "generatedAt": "2027-01-01T23:36:43+00:00"
 }
